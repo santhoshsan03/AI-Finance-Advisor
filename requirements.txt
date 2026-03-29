@@ -1,0 +1,42 @@
+# Streamlit UI
+streamlit>=1.37.0
+
+# Data handling
+pandas>=2.2.2
+numpy>=1.26.4
+
+# ML
+scikit-learn>=1.4.2
+tensorflow>=2.17.0
+
+# Finance data
+yfinance>=0.2.41
+
+# Plotting
+matplotlib>=3.9.1
+plotly
+seaborn
+
+
+
+# Authentication for Streamlit
+streamlit-authenticator>=0.4.2
+
+# PDF generation
+reportlab>=4.0
+
+
+# AI model
+google-generativeai>=0.4.0
+groq>=0.5.0
+
+# NLP & CV & RAG
+pytesseract>=0.3.10
+opencv-python-headless>=4.9.0
+Pillow>=10.2.0
+spacy>=3.7.4
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# Env config
+python-dotenv>=1.0.1
